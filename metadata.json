@@ -1,0 +1,6 @@
+{
+  "name": "Absolutpoint — Financial Market Research & Stock Advisory",
+  "description": "SEBI-registered equity and positional market research advisory portal featuring methodology, advisory mandates, corporate payment channels, and due-diligence FAQs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

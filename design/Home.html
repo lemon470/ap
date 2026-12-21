@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Absolutpoint — Financial Market Research &amp; Stock Advisory</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d9490c2ba93e017e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FCC019',
+        'on-accent': '#191C20',
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#191C20',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2E3135',
+        'light-on-primary-container': '#EFF0F6',
+        'light-secondary': '#785900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FCC019',
+        'light-on-secondary-container': '#251A00',
+        'light-surface': '#FCF8F8',
+        'light-surface-dim': '#DCD9D9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F3',
+        'light-surface-container': '#F1EDED',
+        'light-surface-container-high': '#EBE7E7',
+        'light-on-surface': '#1C1B1C',
+        'light-on-surface-variant': '#45474A',
+        'light-outline': '#75777B',
+        'light-outline-variant': '#C5C6CA',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Gelasio"', 'sans-serif'],
+        'headline': ['"Gelasio"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-screen-2xl mx-auto px-8 lg:px-12 h-20 flex items-center justify-between gap-6">
+        <a href="../home/Home.html" class="flex items-center gap-3">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="20" width="8" height="6" fill="#FCC019"></rect>
+            <rect x="10" y="13" width="8" height="13" fill="#FCC019"></rect>
+            <rect x="18" y="6" width="8" height="20" fill="#191C20"></rect>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-none">Absolutpoint</span>
+            <span class="font-mono text-label-sm text-light-on-surface-variant">SEBI INH000014820</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+          <a href="../home/Home.html" aria-current="page" class="font-body text-label-lg text-light-on-surface border-b-2 border-accent pb-1">Home</a>
+          <a href="../about/About.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface border-b-2 border-transparent pb-1 transition-colors duration-state-change ease-state-change">About</a>
+          <a href="../services/Services.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface border-b-2 border-transparent pb-1 transition-colors duration-state-change ease-state-change">Services</a>
+          <a href="../payments/Payments.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface border-b-2 border-transparent pb-1 transition-colors duration-state-change ease-state-change">Payments</a>
+          <a href="../faqs/QueriesFAQs.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-on-surface border-b-2 border-transparent pb-1 transition-colors duration-state-change ease-state-change">Queries / FAQs</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <a href="#proposal-form" class="inline-flex items-center justify-center px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Request Callback</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Editorial Split Hero -->
+      <section class="max-w-screen-2xl mx-auto px-8 lg:px-12 py-12 lg:py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7 flex flex-col gap-6">
+            <div class="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full bg-light-surface-container border border-light-outline-variant">
+              <span class="w-2 h-2 rounded-full bg-accent"></span>
+              <span class="font-mono text-label-sm text-light-on-surface">INSTITUTIONAL EQUITY &amp; POSITIONAL RESEARCH</span>
+            </div>
+
+            <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              Disciplined market research, built for steady compounding.
+            </h1>
+
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Absolutpoint delivers SEBI-registered stock advisory and positional research mandates with predefined entry zones, strict stop-loss rules, and zero brokerage conflicts. Built to accompany your advisory proposal with complete transparency.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#proposal-form" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Request Proposal Callback</span>
+              </a>
+              <a href="../services/Services.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-body text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Explore Research Plans</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <figure class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgAfD6HbET-T53VseAzxcZnBIvcvrO8JUOwf3Iiut4j0tP1RqswVymw5AcGZxkJ4XQmQZfzi_GfJGmmuV7YUSgCvJ9U4kN9VOKvPOd9zibSR73K5epeCI3Sl1x0DExQPmWBSqHs31PVGv0EBh1txa89GcBqu_sBLNqCerE3QKMXGF5DzeE7Pp24XHzszG9Stx9N7INZJelT4EXoFlOZCHiLemHOkSfMGSKlQ6Kh0GjvNRYkz4JZb5cFUk" alt="Architectural ascending golden-yellow steps symbolizing disciplined portfolio growth" class="w-full h-80 lg:h-96 object-cover" data-stitch-original-src="fd5c10b121066d94===../../uploads/i-want-yellow-steps-from-the-side-anyt-c-47109e.png">
+              <figcaption class="px-5 py-4 bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between gap-4">
+                <span class="font-body text-body-md text-light-on-surface-variant">Stepwise positional conviction with defined risk limits.</span>
+                <span class="font-mono text-label-sm text-light-secondary shrink-0">EST. 2017</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust Metrics Strip -->
+      <section class="border-y border-light-outline-variant bg-light-surface-container-lowest">
+        <div class="max-w-screen-2xl mx-auto px-8 lg:px-12 py-8">
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="flex flex-col gap-1">
+              <span class="font-mono text-label-sm text-light-on-surface-variant">SEBI REGISTRATION</span>
+              <span class="font-mono text-headline-md text-light-on-surface tabular-nums">INH000014820</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-mono text-label-sm text-light-on-surface-variant">RESEARCH TRACK RECORD</span>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums">9+ Years</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-mono text-label-sm text-light-on-surface-variant">ACTIVE CLIENT MANDATES</span>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums">1,420+</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <span class="font-mono text-label-sm text-light-on-surface-variant">TARGET RISK-REWARD</span>
+              <span class="font-headline text-headline-md text-light-on-surface tabular-nums">1 : 2.6</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proposal Overview & Pillars -->
+      <section class="max-w-screen-2xl mx-auto px-8 lg:px-12 py-12 lg:py-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+          <div class="flex flex-col gap-2">
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Why investors trust Absolutpoint</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose">Every sales proposal is backed by verifiable compliance, documented research notes, and direct analyst access.</p>
+          </div>
+          <a href="../about/About.html" class="font-body text-label-lg text-light-on-surface underline underline-offset-4 hover:text-light-secondary">Read our methodology</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-secondary">ZERO CONFLICT</span>
+              <span class="material-symbols-outlined text-title-lg text-light-on-surface" aria-hidden="true">verified_user</span>
+            </header>
+            <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Fee-Only Research Desk</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              We earn strictly from transparent advisory subscriptions—never from brokerage commissions, profit-sharing, or third-party distribution.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <header class="flex items-center justify-between gap-2">
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-light-secondary">RISK FIRST</span>
+              <span class="material-symbols-outlined text-title-lg text-light-on-surface" aria-hidden="true">shield</span>
+            </header>
+            <h3 data-design-text-token="title-lg" class="font-body text-title-lg text-light-on-surface">Predefined Stop-Loss &amp; Sizing</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Every positional call specifies exact entry bands, capital allocation percentage, and hard invalidation levels before execution.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Lead Capture Form + WhatsApp QR Code -->
+      <section id="proposal-form" class="border-t border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-screen-2xl mx-auto px-8 lg:px-12 py-12 lg:py-16">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+            <!-- Name, Mobile, Email Form -->
+            <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 lg:p-8 flex flex-col gap-6">
+              <div class="flex flex-col gap-2">
+                <span class="font-mono text-label-sm text-light-secondary">PROPOSAL CALLBACK</span>
+                <h2 class="font-headline text-headline-md text-light-on-surface">Request a walkthrough or sample research note</h2>
+                <p class="font-body text-body-md text-light-on-surface-variant">Leave your details below and our senior research desk will reach out within 2 business hours.</p>
+              </div>
+
+              <form id="lead-form" class="flex flex-col gap-5" onsubmit="handleLeadSubmit(event)">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5 w-full">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Full Name</span>
+                  <input type="text" required placeholder="e.g., Rajesh Kulkarni" class="w-full px-4 py-3 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                </label>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                  <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5 w-full">
+                    <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Mobile Number</span>
+                    <input type="tel" required inputmode="tel" placeholder="+91 98200 12345" class="w-full px-4 py-3 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md tabular-nums focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                  </label>
+
+                  <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5 w-full">
+                    <span data-design-text-token="label-lg" class="font-body text-label-lg text-light-on-surface">Email Address</span>
+                    <div class="relative flex items-center">
+                      <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">mail</span>
+                      <input type="email" required inputmode="email" placeholder="name@company.in" class="w-full pl-10 pr-4 py-3 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+                    </div>
+                  </label>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                  <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+                    <span data-design-text-token="label-lg">Request Proposal Callback</span>
+                  </button>
+                  <span class="font-body text-label-sm text-light-on-surface-variant">Zero spam. Used strictly for proposal &amp; KYC follow-up.</span>
+                </div>
+
+                <div id="lead-success" hidden class="p-4 rounded bg-light-surface-container-low border border-success text-light-on-surface flex items-center gap-3">
+                  <span class="material-symbols-outlined text-title-lg text-success" aria-hidden="true">check_circle</span>
+                  <span class="font-body text-body-md">Thank you. Your callback request is logged with the Absolutpoint desk.</span>
+                </div>
+              </form>
+            </div>
+
+            <!-- WhatsApp QR Code Card -->
+            <aside class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 lg:p-8 flex flex-col items-center text-center gap-5">
+              <div class="w-full flex items-center justify-between pb-4 border-b border-light-outline-variant">
+                <span class="font-mono text-label-sm text-light-on-surface">VERIFIED WHATSAPP DESK</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-accent text-on-accent font-mono text-label-sm">ACTIVE</span>
+              </div>
+
+              <div class="p-3 bg-light-surface-container-lowest border border-light-outline-variant rounded">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCXWuctc0inJvtR9EuxT6tDGu_h8zY7Pan3EZLphYDmy9p8uPHRolK2xWh6e7LIVmDpyJCHeAZZF0P3wdpyx8WHQvRP5PXrD1UDSFnjw3NYrCj3Mg5w_CPOK0yfYWBPYe9xuQZgS7JEV20Jz__0I3anxyZcJo_PT8CYx_u8HvVdCBkEfZgxai2BuVkAnusremhH1AJ9fyZDUkaIyTMPRBQyK1l4bhEx8-qhsNuOukLsV46QJ6U" alt="Scan QR code to message Absolutpoint on WhatsApp" class="w-44 h-44 object-contain" data-stitch-original-src="5aa68b3dde177dd0===../../images/whatsapp_qr.jpg">
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-headline-md text-light-on-surface">Scan to connect on WhatsApp</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant">Verify our official desk, request a sample positional call, or share your proposal reference.</p>
+              </div>
+
+              <div class="w-full pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+                <span class="font-mono text-mono-md text-light-on-surface tabular-nums">+91 22 4890 7120</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant">Mon–Sat · 9:00 AM – 6:30 PM</span>
+              </div>
+            </aside>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t border-light-outline-variant">
+      <div class="max-w-screen-2xl mx-auto px-8 lg:px-12 py-10 flex flex-col gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+          <div class="md:col-span-5 flex flex-col gap-2">
+            <span class="font-headline text-title-lg text-light-on-primary">Absolutpoint Research Pvt. Ltd.</span>
+            <span class="font-mono text-label-sm text-light-on-primary-container">SEBI Research Analyst Reg. No.: INH000014820</span>
+            <p class="font-body text-body-md text-light-on-primary-container max-w-md">
+              704, Maker Chambers V, Nariman Point, Mumbai 400021 · compliance@absolutpoint.in
+            </p>
+          </div>
+
+          <div class="md:col-span-7 flex flex-wrap md:justify-end gap-6">
+            <a href="../home/Home.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Home</a>
+            <a href="../about/About.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">About</a>
+            <a href="../services/Services.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Services</a>
+            <a href="../payments/Payments.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Payments</a>
+            <a href="../faqs/QueriesFAQs.html" class="font-body text-body-md text-light-on-primary-container hover:text-light-on-primary">Queries / FAQs</a>
+          </div>
+        </div>
+
+        <div class="pt-6 border-t border-light-primary-container">
+          <p class="font-body text-label-sm text-light-on-primary-container leading-relaxed">
+            Disclosure: Investments in securities market are subject to market risks. Read all the related documents carefully before investing. Registration granted by SEBI and certification from NISM in no way guarantee performance of the intermediary or provide any assurance of returns to investors.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function handleLeadSubmit(e) {
+      e.preventDefault();
+      var box = document.getElementById('lead-success');
+      if (box) box.hidden = false;
+    }
+  </script>
+
+
+</body></html>
